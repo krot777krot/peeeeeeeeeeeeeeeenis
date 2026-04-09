@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="f00347f51fae49cda7d4bc0f8c2c4751" Name="Diagram1">
+        <EntityTypeShape EntityType="ShoeStoreModel.Category" Width="1.5" PointX="3" PointY="11.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShoeStoreModel.Postavchik" Width="1.5" PointX="3" PointY="13.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShoeStoreModel.Proizvoditel" Width="1.5" PointX="3" PointY="16.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShoeStoreModel.Pvz" Width="1.5" PointX="3" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShoeStoreModel.Role" Width="1.5" PointX="0.75" PointY="1.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShoeStoreModel.Sostav_zakaza" Width="1.5" PointX="7.5" PointY="1.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShoeStoreModel.Status" Width="1.5" PointX="3" PointY="8.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShoeStoreModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="5.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShoeStoreModel.Tovar" Width="1.5" PointX="5.25" PointY="12.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShoeStoreModel.User" Width="1.5" PointX="3" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="ShoeStoreModel.Zakaz" Width="1.5" PointX="5.25" PointY="1" IsExpanded="true" />
+        <AssociationConnector Association="ShoeStoreModel.FK_Tovar__Category_" ManuallyRouted="false" />
+        <AssociationConnector Association="ShoeStoreModel.FK_Tovar__Postavchik_" ManuallyRouted="false" />
+        <AssociationConnector Association="ShoeStoreModel.FK_Tovar__Proizvoditel_" ManuallyRouted="false" />
+        <AssociationConnector Association="ShoeStoreModel.FK_Zakaz__Pvz_" ManuallyRouted="false" />
+        <AssociationConnector Association="ShoeStoreModel.FK_User__Role_" ManuallyRouted="false" />
+        <AssociationConnector Association="ShoeStoreModel.FK__Sostav_zakaza___Tovar_" ManuallyRouted="false" />
+        <AssociationConnector Association="ShoeStoreModel.FK__Sostav_zakaza___Zakaz_" ManuallyRouted="false" />
+        <AssociationConnector Association="ShoeStoreModel.FK_Zakaz__Status_" ManuallyRouted="false" />
+        <AssociationConnector Association="ShoeStoreModel.FK_Zakaz__User_" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

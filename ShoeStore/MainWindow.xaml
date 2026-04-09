@@ -1,0 +1,87 @@
+﻿<Window x:Class="ShoeStore.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Магазин обуви" Height="700" Width="1200"
+        WindowStartupLocation="CenterScreen"
+        Background="{StaticResource MainBackground}"
+        WindowState="Maximized">
+    <!-- при запуске окно будет сразу во весь экран -->
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <Border Grid.Row="0" Background="{StaticResource HeaderGradient}" Padding="15,10">
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <Border Grid.Column="0" Width="50" Height="50" CornerRadius="25" 
+                        Background="White" Effect="{StaticResource DropShadow}">
+                    <Image Source="/Resources/Icon.png" Width="35" Height="35" 
+                           Stretch="Uniform" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                </Border>
+
+                <TextBlock Grid.Column="1" Text="ОБУВЬ" FontSize="28" 
+                           FontWeight="Bold" Foreground="White" 
+                           VerticalAlignment="Center" HorizontalAlignment="Left" Margin="15,0,0,0">
+                    <TextBlock.Effect>
+                        <DropShadowEffect BlurRadius="5" ShadowDepth="2" Opacity="0.5"/>
+                    </TextBlock.Effect>
+                </TextBlock>
+
+                <Border Grid.Column="2" Background="White" CornerRadius="20" Padding="15,8" 
+                        Effect="{StaticResource DropShadow}">
+                    <StackPanel Orientation="Horizontal">
+                        <Border Background="{StaticResource SecondaryBackground}" 
+                                CornerRadius="15" Padding="10,4" Margin="0,0,10,0">
+                            <TextBlock x:Name="txtUserRole" Text="Гость" 
+                                       Foreground="White" FontWeight="Bold" 
+                                       FontSize="11" HorizontalAlignment="Center"/>
+                        </Border>
+                        <TextBlock x:Name="txtUserInfo" Text="Гость" 
+                                   Foreground="{StaticResource SecondaryBackground}" 
+                                   FontWeight="SemiBold" VerticalAlignment="Center"/>
+                        <Button x:Name="btnLogout" Content="ВЫЙТИ" Click="btnLogout_Click" 
+                                Width="80" Height="30" Margin="10,0,0,0" FontSize="12"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </Border>
+
+        <Grid Grid.Row="1">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="250"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Border Grid.Column="0" Background="#F5F5F5" BorderBrush="#E0E0E0" BorderThickness="0,0,1,0">
+                <StackPanel Margin="15,20">
+                    <TextBlock Text="МЕНЮ" FontSize="18" FontWeight="Bold" 
+                               Foreground="{StaticResource AccentColor}" Margin="0,0,0,20"/>
+
+                    <Button x:Name="btnTovar" Content=" Товары" Click="btnTovar_Click" 
+                            Height="45" Margin="0,5" HorizontalAlignment="Stretch" FontSize="14"/>
+
+                    <Button x:Name="btnZakaz" Content="Заказы" Click="btnZakaz_Click" 
+                            Height="45" Margin="0,5" HorizontalAlignment="Stretch" 
+                            FontSize="14" Visibility="Collapsed"/>
+                </StackPanel>
+            </Border>
+
+            <Border Grid.Column="1" Background="{StaticResource MainBackground}">
+                <Frame x:Name="MainFrame" NavigationUIVisibility="Hidden"/>
+            </Border>
+        </Grid>
+
+        <Border Grid.Row="2" Background="#F8F8F8" Padding="10" BorderBrush="#E0E0E0" BorderThickness="0,1,0,0">
+            <TextBlock Text="© 2026 Магазин обуви. Все права защищены." 
+                       HorizontalAlignment="Center" FontSize="11" Foreground="#999999"/>
+        </Border>
+    </Grid>
+</Window>
